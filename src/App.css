@@ -1,0 +1,132 @@
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08);
+}
+
+.calculator-card h1 {
+  margin: 0;
+  color: #172554;
+  font-size: 27px;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 10px 0 30px;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 9px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #2563eb;
+}
+
+.calculate-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.calculate-btn:hover {
+  background: #1d4ed8;
+}
+
+.error-message {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.result-container {
+  margin-top: 26px;
+  padding: 22px;
+  background: #eff6ff;
+  border-radius: 12px;
+}
+
+.result-container h2 {
+  margin: 0 0 20px;
+  color: #172554;
+  font-size: 18px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.result-item:last-child {
+  margin-bottom: 0;
+}
+
+.result-item strong {
+  color: #1d4ed8;
+  font-size: 16px;
+  text-align: right;
+}
+
+@media (max-width: 480px) {
+  .calculator-card {
+    padding: 24px 18px;
+  }
+
+  .calculator-card h1 {
+    font-size: 23px;
+  }
+
+  .result-item {
+    align-items: flex-start;
+  }
+}
